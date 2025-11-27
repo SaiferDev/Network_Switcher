@@ -1,0 +1,4 @@
+WMI~=1.5.1
+pywin32
+ipaddress
+#tkinter включен в стандартную библиотеку Python
